@@ -1,6 +1,7 @@
 .solar-system {
+	padding-top: 104px;
 	&__title {
-		margin-bottom: 90px;
+		margin-bottom: 70px;
 
 		@media (max-width: 768px) {
 			margin-bottom: 45px;
@@ -15,7 +16,7 @@
 		display: flex;
 		justify-content: space-between;
 		align-items: center;
-		margin-bottom: 170px;
+		margin-bottom: 150px;
 		gap: 20px;
 
 		@media (max-width: 768px) {
@@ -28,7 +29,8 @@
 	}
 
 	&__planets {
-		padding-left: 57px;
+		padding-left: 56px;
+		line-height: 125%;
 	}
 
 	&__planets-item {
@@ -47,12 +49,28 @@
 		}
 	}
 
+	&__inner-img {
+		max-width: 315px;
+		width: 100%;
+
+		@media (max-width: 992px) {
+			max-width: 215px;
+		}
+
+		@media (max-width: 576px) {
+			max-width: 155px;
+		}
+	}
+
 	&__img {
-		width: 29vw;
+		width: 100%;
+		object-fit: contain;
 	}
 
 	&__text {
-		margin: 0;
+		margin: 0 auto;
+		max-width: 860px;
+		line-height: 123%;
 		text-align: center;
 		color: var(--orange-color);
 	}

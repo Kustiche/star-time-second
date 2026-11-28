@@ -2,6 +2,14 @@
 	position: relative;
 	padding: 373px 0;
 
+	@media (max-width: 992px) {
+		padding: 140px;
+	}
+
+	@media (max-width: 768px) {
+		padding: 70px;
+	}
+
 	&::before {
 		position: absolute;
 		content: '';
