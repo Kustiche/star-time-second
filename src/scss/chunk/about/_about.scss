@@ -1,3 +1,5 @@
+@use '../../mixins/adaptive-font' as *;
+
 .about {
 	padding-bottom: 405px;
 
@@ -13,5 +15,11 @@
 		@media (max-width: 768px) {
 			width: 100%;
 		}
+	}
+
+	&__text {
+		@include adaptive-font(36, 16);
+		text-align: left;
+		line-height: 125%;
 	}
 }
