@@ -1,7 +1,7 @@
 .hero {
 	position: relative;
 	padding-top: 120px;
-	padding-bottom: 437px;
+	padding-bottom: 440px;
 	background-color: #c0955b;
 
 	@media (max-width: 1200px) {
@@ -18,7 +18,7 @@
 	}
 
 	&__content {
-		margin-bottom: 210px;
+		margin-bottom: 195px;
 		max-width: 1200px;
 		width: 100%;
 
@@ -36,7 +36,7 @@
 		bottom: -48vw;
 		left: 50%;
 		margin: 0 auto;
-		width: 70vw;
+		width: 71vw;
 		aspect-ratio: 1348 / 1348;
 		opacity: 0.5;
 		transform: rotate(0deg) translateX(-50%);
