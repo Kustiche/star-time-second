@@ -1,5 +1,5 @@
 .footer {
-	padding-bottom: 130px;
+	padding: 130px 0;
 
 	@media (max-width: 768px) {
 		padding-bottom: 65px;
@@ -16,7 +16,7 @@
 	}
 
 	&__title {
-		margin-bottom: 90px;
+		margin-bottom: 72px;
 
 		@media (max-width: 768px) {
 			margin-bottom: 45px;
