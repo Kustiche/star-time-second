@@ -1,0 +1,29 @@
+.about-hero {
+	padding-bottom: 356px;
+
+	@media (max-width: 992px) {
+		padding: 140px 0;
+	}
+
+	@media (max-width: 768px) {
+		padding: 70px 0;
+	}
+
+	&__content {
+		margin-bottom: 0;
+		gap: 50px;
+	}
+
+	&__title {
+		margin: 0 auto;
+		max-width: 850px;
+
+		span {
+			line-height: 160%;
+		}
+	}
+
+	&__text {
+		line-height: 125%;
+	}
+}
